@@ -10,7 +10,7 @@
   "lockFileMaintenance": {
     "enabled": false
   },
-  "minimumReleaseAge": "14 days",
+  "minimumReleaseAge": "7 days",
   "packageRules": [
     {
       "groupName": "all non-major dependencies",
