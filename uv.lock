@@ -496,16 +496,16 @@ wheels = [
 
 [[package]]
 name = "dcc-backend-common"
-version = "0.1.25"
+version = "0.1.26"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pydantic" },
     { name = "python-dotenv" },
     { name = "structlog" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/73/53/164ee9b6da768695e9a4d733838951fb99fdb67e04167b81ca1290536dc8/dcc_backend_common-0.1.25.tar.gz", hash = "sha256:8767077c3b06e80efc8213b7f0550bcd2a330188369952814d0b3a4aacaf77f0", size = 239609, upload-time = "2026-11-20T10:49:29.817Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/91/5c/8e82f6ce2c501e56e6d45be855fdcff5a69cfa3d3e1dfa5dd4e1fce5fcc5/dcc_backend_common-0.1.26.tar.gz", hash = "sha256:218f9672763ac7b12bb8fb6eb1ec2083258b70a50115ef8f3a81516b1ffcd749", size = 242398, upload-time = "2026-12-03T07:51:43.374Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/3a/6c/9f99abd159acccc4da79e339bc2e2b3882444948c4581c598d40a4151a21/dcc_backend_common-0.1.25-py3-none-any.whl", hash = "sha256:2f19ac6bec46dde098c7b8614e7829eaa523fc90dd0d8930f2f1a90be008500f", size = 42902, upload-time = "2026-11-20T10:49:28.597Z" },
+    { url = "https://files.pythonhosted.org/packages/26/99/67b2453905acc73ab42cfe5e8c2f0b9e15d80df641b4c0b753a571d999ee/dcc_backend_common-0.1.26-py3-none-any.whl", hash = "sha256:8e8040d6d37eb316cc0c24e1984e58a363ba6728a959ad6d1efe01b3239821ea", size = 43039, upload-time = "2026-12-03T07:51:41.93Z" },
 ]
 
 [package.optional-dependencies]
@@ -2641,7 +2641,7 @@ dev = [
 requires-dist = [
     { name = "audioop-lts", marker = "python_full_version >= '3.13'" },
     { name = "cachetools", specifier = ">=7.0.1" },
-    { name = "dcc-backend-common", extras = ["fastapi", "pydantic-ai"], specifier = "==0.1.25" },
+    { name = "dcc-backend-common", extras = ["fastapi", "pydantic-ai"], specifier = "==0.1.26" },
     { name = "dependency-injector", specifier = ">=4.48.3" },
     { name = "fastapi", extras = ["standard"], specifier = ">=0.133.1" },
     { name = "griffe", specifier = ">=1.5.0" },
