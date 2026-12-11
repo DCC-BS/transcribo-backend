@@ -1,8 +1,8 @@
 [tools]
 "github:dmno-dev/varlock" = { version = "1.25.0", version_prefix = "varlock@" }
 pass-cli = "latest"
-usage = "7.4.1"
-uv = "0.13.10"
+usage = "7.5.0"
+uv = "0.13.13"
 
 [plugins]
 pass-cli = "https://github.com/DCC-BS/mise-proton-pass-cli"
